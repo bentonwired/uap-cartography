@@ -1,10 +1,10 @@
 {
-  "avg_confidence": 0.04396186440677966,
+  "avg_confidence": 0.03707264957264957,
   "ai_success_rate": 100.0,
   "ai_success_rate_7d": 100.0,
-  "last_updated": "2026-12-14T07:00:06.565577+00:00",
+  "last_updated": "2026-12-14T13:00:14.097659+00:00",
   "quality_score": "high",
-  "total_runs": 118,
-  "tracking_since": "2026-11-14T07:00:43.067097+00:00",
+  "total_runs": 117,
+  "tracking_since": "2026-11-14T19:00:09.140085+00:00",
   "days_of_data": 29
 }
